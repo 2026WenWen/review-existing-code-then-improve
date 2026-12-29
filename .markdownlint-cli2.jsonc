@@ -1,0 +1,17 @@
+{
+  // The original README files are kept verbatim and are not subject to new lint rules.
+  "globs": [
+    "**/*.md",
+    "!README.md",
+    "!node_modules/**"
+  ],
+  "ignores": [
+    "README.md"
+  ],
+  "config": {
+    // Chinese paragraphs should stay on one line for readable diffs.
+    "MD013": false,
+    // Fenced code only: the offline link checker intentionally ignores those.
+    "MD046": { "style": "fenced" }
+  }
+}

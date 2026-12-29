@@ -1,0 +1,48 @@
+name: 文档问题
+description: 报告错误、歧义、失效链接或过时描述
+title: "[Docs] "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请勿在这里填写任何密钥、个人数据或安全漏洞细节；安全问题请先阅读 SECURITY.md 并通过私密渠道报告。
+  - type: input
+    id: location
+    attributes:
+      label: 位置
+      description: 文件路径、章节标题或链接
+      placeholder: 例如 CONTRIBUTING.md#本地文档门禁
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题是什么
+      description: 实际看到的内容与为何不正确、含糊或容易误解
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 建议如何修正
+      description: 给出期望表述、依据或至少一个可核对的修正方向
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 补充证据
+      description: 可复现的命令输出、来源链接或截图；请脱敏
+    validations:
+      required: false
+  - type: dropdown
+    id: impact
+    attributes:
+      label: 影响
+      options:
+        - 小幅表述问题
+        - 会阻碍贡献或评审
+        - 可能误导安全或权限判断（请转私密渠道）
+    validations:
+      required: true

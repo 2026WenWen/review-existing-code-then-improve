@@ -1,0 +1,45 @@
+name: 文档改进
+description: 提议新增或重组团队手册、指南和模板
+title: "[Docs] "
+labels: []
+body:
+  - type: input
+    id: audience
+    attributes:
+      label: 主要读者
+      description: 哪类成员或工作流会使用这份文档？
+      placeholder: 例如 新加入的 AI 角色、评审人、维护者
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: 当前差距
+      description: 现在缺什么、哪一步容易卡住或产生分歧？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 最小改动建议
+      description: 打算新增或修改哪些文件？能否用较少内容解决？
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: 如何确认改进有效
+      description: 可由读者核验的检查点、链接或示例
+    validations:
+      required: false
+  - type: dropdown
+    id: knowledgebase
+    attributes:
+      label: 是否属于长期稳定手册
+      description: 仅稳定手册在合并并确认后进入知识库；进度和变更记录不进入
+      options:
+        - 不确定，待评审
+        - 是，候选知识库材料
+        - 否，只留仓库
+    validations:
+      required: true
